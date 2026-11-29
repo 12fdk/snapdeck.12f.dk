@@ -1,6 +1,6 @@
 # SnapDeck AI — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-11-28 (no row due — first queued is Dec 7 #1, week starts in 9 days; pruned published Nov 30 #5; Nov 16 #3 still stuck `publishing` 9 days past its 2026-11-19 slot; §7 review not due — Saturday)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-11-29 (no row due — first queued is Dec 7 #1, week starts in 8 days, first due night Dec 1; prune removed nothing; Nov 16 #3 still stuck `publishing` 10 days past its 2026-11-19 slot; §7 review not due — Sunday)
 
 ## 1. What this is & how it's updated
 
@@ -886,3 +886,19 @@ Append-only. Newest at bottom. Never edit or delete rows.
   watching. Next build: Dec 7 #1 (reel, No signal, "Train home for the
   holidays, tunnels all the way, exam in January.", Highlighter · v1 a-major),
   due from the night of Dec 1.
+
+- 2026-11-29 — no row due tonight: the first `queued` §6 row is Dec 7 #1 and its
+  week starts Mon Dec 7 (8 days out; due only when ≤7 — first due night is
+  Mon Dec 1). §7 review not due (Sunday — the §7 procedure runs Mondays).
+  `plan_prune` removed nothing (no `posted`/published `built` rows — the Nov 30
+  rows published Nov 16–27 and are already pruned; Nov 16 #3 still `built`/
+  publishing at 2026-11-19T17:00Z). Funnel 7d (11-22→11-29): profile taps 0,
+  site landings 0, App Store taps 0 (27 pageviews, 27 visitors, 27 visits vs
+  8/6/7 prev 7d) — still no attributed social traffic. Schedule checked: no
+  `failed` posts to reschedule; only the stuck 2026-05-30 `publishing` post
+  (6a0ab5e70017d53c950c, §9 owner Robert) and the Nov 16 #3 carousel
+  (6af328a22584cc1de91f), now 10 days past its 2026-11-19T17:00Z slot still in
+  `publishing` — reschedule refused (`publishing` posts can only become
+  ready/failed/draft first); watching. Next build: Dec 7 #1 (reel, No signal,
+  "Train home for the holidays, tunnels all the way, exam in January.",
+  Highlighter · v1 a-major), due from the night of Dec 1.
