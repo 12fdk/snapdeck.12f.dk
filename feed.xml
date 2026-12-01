@@ -6,8 +6,16 @@
     <description>Study tips, memory science and exam prep for students — from the team behind SnapDeck AI.</description>
     <language>en</language>
     <atom:link href="https://snapdeck.12f.dk/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 24 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>Is rereading notes effective? What to do instead</title>
+      <link>https://snapdeck.12f.dk/blog/is-rereading-notes-effective/</link>
+      <guid isPermaLink="true">https://snapdeck.12f.dk/blog/is-rereading-notes-effective/</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+      <category>memory-science</category>
+      <description>Is rereading notes effective? It feels productive, but it builds weaker memory than testing yourself. What to do instead, and when rereading still works.</description>
+    </item>
     <item>
       <title>How to study with ADHD without a two-hour focus block</title>
       <link>https://snapdeck.12f.dk/blog/study-without-a-two-hour-focus-block/</link>
