@@ -1,6 +1,6 @@
 # SnapDeck AI — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-05 (no row due — first `queued` row is Dec 14 #1, due from the night of Dec 7; plan_prune removed the published Dec 7 #5 row, 6b12cd477503f54e3d40, published 2026-12-04T14:33Z; Nov 16 #3 still stuck `publishing` 16 days past its slot; no failed posts)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-06 (no row due — first `queued` row is Dec 14 #1, due from the night of Dec 7; plan_prune removed nothing; Nov 16 #3 still stuck `publishing` 17 days past its slot; no failed posts)
 
 ## 1. What this is & how it's updated
 
@@ -925,3 +925,21 @@ Append-only. Newest at bottom. Never edit or delete rows.
   watching. Next build: Dec 14 #1 (reel, Countdown, progress stats,
   Highlighter · v0 c-major, "Last final on Friday. See what's mastered,
   honestly."), due from the night of Dec 7.
+
+- 2026-12-06 — no row due tonight: the first `queued` §6 row is Dec 14 #1 and
+  its week starts Mon Dec 14 (8 days out; due only when ≤7 — first due night
+  is tomorrow, Sun Dec 7). §7 review not due (Sunday — the §7 procedure runs
+  Mondays). `plan_prune` removed nothing (no `posted`/published `built` rows —
+  Dec 7 #1–#4 built/scheduled 2026-12-10; Dec 7 #5 published Dec 4, pruned
+  2026-12-05). Funnel 7d (11-29→12-06): profile taps 0, site landings 0,
+  App Store taps 0 (pageviews 35 / prev 27, visitors 34 / prev 27, visits 34 /
+  prev 27) — still no attributed social traffic. Schedule checked: no `failed`
+  posts to reschedule; only the stuck 2026-05-30 `publishing` post
+  (6a0ab5e70017d53c950c, §9 owner Robert) and the Nov 16 #3 carousel
+  (6af328a22584cc1de91f), now 17 days past its 2026-11-19T17:00Z slot still in
+  `publishing` (reschedule refused on every retry since 2026-11-28 —
+  `publishing` posts can only become ready/failed/draft first); watching.
+  Next build: tomorrow, Dec 14 #1 (reel, Countdown, progress stats,
+  Highlighter · v0 c-major, "Last final on Friday. See what's mastered,
+  honestly.") — first due row; fresh shoot required, scene per the row (snowy
+  campus path at dusk, gold lamp posts).
