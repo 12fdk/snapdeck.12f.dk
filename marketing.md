@@ -1,6 +1,6 @@
 # SnapDeck AI — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-08 (built Dec 14 #2 `snapdeck-dec14-2`, post 6b1811e1c1ab9ffe8e8c, scheduled 2026-12-20T17:00Z; §7 Monday review ran 12-07: 5 posts published 11-24→11-30 all NO-DATA (metricsUpdatedAt null, issue #27); plan_prune removed the published Dec 14 #1 row; no failed posts)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-08 (built Dec 14 #3 `snapdeck-dec14-3`, postiz:cmxf7egle0015uw7rcxy7a165, scheduled 2026-12-14T17:00Z; §7 review not due (Tuesday); plan_prune removed the early-published Dec 14 #2 row; no failed posts)
 
 ## 1. What this is & how it's updated
 
@@ -790,6 +790,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
   week: 4 exams in 5 days. Study what you don't know yet."), due tomorrow.
 | 2026-11-23 | 6af47dcb88d54607ad57 "Notes so messy only you can read them." (reel, 1 a.m. / messy-notes) | IG r/l/c/s/sh n/a · FB r/l/c/s/sh n/a (collect-metrics wrote nothing; metricsUpdatedAt null, issue #27) · Umami 7d after publish (11-11→11-18): 0 pageviews, 0 visits, 0 IG/FB referrer visits, 0 appstore taps — not attributable (no /go hop) | NO-DATA | none — re-judge once collect-metrics fills metrics |
 | 2026-11-23 | 6afb1908354238e7f109 "Flying home for Thanksgiving, finals the week after. Airplane mode, still studying." (reel, No signal) | IG r/l/c/s/sh n/a · FB r/l/c/s/sh n/a (collect-metrics wrote nothing; metricsUpdatedAt null, issue #27) · Umami 7d after publish (11-16→11-23): 0 pageviews, 0 visits, 0 IG/FB referrer visits, 0 appstore taps — not attributable (no /go hop) | NO-DATA | none — re-judge once collect-metrics fills metrics |
+| 2026-12-08 | built `snapdeck-dec14-3` (postiz:cmxf7egle0015uw7rcxy7a165), §6 Dec 14 #3 "Last exam done. The 300 index cards on your floor: also done." (reel, 1 a.m., Decks on your phone) | IG/FB not yet published (scheduled 2026-12-14T17:00Z Mon — the week's Thu 12-17 / Sun 12-20 slots were held by #1/#2, both early-published on the platform Dec 7 / Dec 8; live schedule re-checked, no clash) · funnel 7d (12-01→12-08): 0 profile taps / 0 landings / 0 App Store taps (38 pageviews / 38 visitors vs 31/30) — product-focused | — (built, not yet published) | 19.0 s, 5 body shots + end card, 2 LTX clips (push-in over cards; lateral slide past a face-down phone), stills fresh (sd-social-20261208r; A/C re-rolled for cool pale low sun), every frame vision-QA'd: no text / faces / screens, one gold broom handle, phone always face-down; Lamp skin · v2 g-min (next in rotation); look: dorm floor, low cool morning sun stripe, gold broom — distinct from the 12 recent looks |
 
 ## 9. Open questions & watch items
 
