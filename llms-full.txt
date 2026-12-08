@@ -65,6 +65,10 @@ SnapDeck AI is built with privacy as a core principle:
 
 The SnapDeck AI blog publishes practical study advice for students at https://snapdeck.12f.dk/blog/ (RSS feed: https://snapdeck.12f.dk/feed.xml). Posts are tagged `study-tips`, `memory-science` or `exam-prep`.
 
+### How to study a subject you hate (and actually start) (2026-12-08, study-tips)
+https://snapdeck.12f.dk/blog/how-to-study-a-subject-you-hate/
+A practical plan for studying a subject you avoid. It explains why the avoidance is a loop rather than a character flaw, how to shrink the first act until starting is trivial, how to start from questions instead of reading, why short regular sessions beat heroic ones, how to enter a subject whose basics you are missing, and how to design triggers so the plan survives a tired week.
+
 ### Is rereading notes effective? What to do instead (2026-12-01, memory-science)
 https://snapdeck.12f.dk/blog/is-rereading-notes-effective/
 Explains why rereading notes produces familiarity and short-term recall but weaker long-term retention than testing yourself, with the testing-effect research behind it. Covers a practical order for running a study session on retrieval (question-first pass, closed-book dump, flashcards, past papers, saying it out loud), the cases where rereading still has a place, and answers common questions about the swap.

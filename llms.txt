@@ -28,6 +28,7 @@ SnapDeck AI is an iOS app that uses Apple Intelligence to generate flashcards fr
 
 Study advice for students, published at https://snapdeck.12f.dk/blog/ (RSS: https://snapdeck.12f.dk/feed.xml).
 
+- [How to study a subject you hate (and actually start)](https://snapdeck.12f.dk/blog/how-to-study-a-subject-you-hate/) — study-tips, 2026-12-08. A practical plan for studying a subject you avoid.
 - [Is rereading notes effective? What to do instead](https://snapdeck.12f.dk/blog/is-rereading-notes-effective/) — memory-science, 2026-12-01. Explains why rereading notes produces familiarity and short-term recall but weaker long-term retention than testing yourself, with the testing-effect research behind it.
 - [How to study with ADHD without a two-hour focus block](https://snapdeck.12f.dk/blog/study-without-a-two-hour-focus-block/) — study-tips, 2026-11-24. A study plan for readers who cannot produce long focus blocks, written for ADHD and for anyone with a short attention span.
 - [Best Flashcard Apps for Memorising Medical Terminology (2026)](https://snapdeck.12f.dk/blog/best-flashcard-apps-medical-terminology/) — memory-science, 2026-11-17. A buyer's guide for nursing and medical students drowning in terminology.

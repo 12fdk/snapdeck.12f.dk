@@ -135,7 +135,7 @@ through = already written; skip those):
 11. ~~Group study that isn't a waste of an afternoon~~ *(covered: group-study-that-works)*
 12. ~~Studying when you are exhausted~~ *(covered: how-to-study-when-tired)*
 13. ~~**Re-reading vs. self-testing** — the single highest-leverage swap in studying · *"is rereading notes effective"*~~ *(covered: is-rereading-notes-effective)*
-14. **How to revise a subject you hate** — starting when there is no motivation left · *"how to study a subject you hate"*
+14. ~~**How to revise a subject you hate** — starting when there is no motivation left · *"how to study a subject you hate"*~~ *(covered: how-to-study-a-subject-you-hate)*
 15. **Studying from a textbook you cannot afford to read all of** — extracting the 20% that is examinable · *"how to study from a textbook"*
 16. ~~What to do the week after a bad exam~~ *(covered: failed-exam-what-now)*
 

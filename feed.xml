@@ -6,8 +6,16 @@
     <description>Study tips, memory science and exam prep for students — from the team behind SnapDeck AI.</description>
     <language>en</language>
     <atom:link href="https://snapdeck.12f.dk/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>How to study a subject you hate (and actually start)</title>
+      <link>https://snapdeck.12f.dk/blog/how-to-study-a-subject-you-hate/</link>
+      <guid isPermaLink="true">https://snapdeck.12f.dk/blog/how-to-study-a-subject-you-hate/</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <category>study-tips</category>
+      <description>You hate the start, not the subject. How to study a subject you hate: tiny openings, friendlier format, short regular sessions, and a plan for the bad week.</description>
+    </item>
     <item>
       <title>Is rereading notes effective? What to do instead</title>
       <link>https://snapdeck.12f.dk/blog/is-rereading-notes-effective/</link>
