@@ -311,8 +311,7 @@ weeks", never "finals on Dec 7".
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Reel look · music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|---|
 | Nov 16 | 3 | Carousel | By hand vs SnapDeck | PDF import | "Law reading list: 6 PDFs, 1 week. Print and copy — or import?" | — | law library long tables, green-shaded lamps, stacked casebooks, deep wood | built 2026-11-10 6af328a22584cc1de91f |
-| Dec 14 | 2 | Carousel | Science, no numbers | Interleaving | "Six hours of chemistry, then nothing else? Try mixing subjects." | — | three different textbooks open on a big table, overhead, warm | built 2026-12-08 6b1811e1c1ab9ffe8e8c |
-| Dec 14 | 3 | Reel | 1 a.m. | Decks on your phone | "Last exam done. The 300 index cards on your floor: also done." | Lamp · v2 g-min | dorm floor with index cards and a broom, low morning sun | queued |
+| Dec 14 | 3 | Reel | 1 a.m. | Decks on your phone | "Last exam done. The 300 index cards on your floor: also done." | Lamp · v2 g-min | dorm floor with index cards and a broom, low morning sun | built 2026-12-08 postiz:cmxf7egle0015uw7rcxy7a165 |
 | Dec 14 | 4 | Carousel | Yours only | No account, no upload | "No account, no email, no upload: what that means for your notes." | — | closed notebook on a frosty windowsill, clean white light | queued |
 | Dec 21 | 1 | Carousel | Ranked | Short daily study | "Winter break, January exams: 4 ways to keep it fresh, ranked." | — | cottage table by a fire, card stack, gold mug, snow outside | queued |
 | Dec 21 | 2 | Reel | Snap it | Vocab from anywhere | "Christmas-market menu in German? That's a vocab deck." | Highlighter · v3 e-min | wooden market stall counter, steaming mug, light bokeh, menu card far out of focus | queued |
