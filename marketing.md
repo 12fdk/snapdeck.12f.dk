@@ -166,6 +166,20 @@ Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 
 
 ## 4. Cadence
 
+- **Feed posts per week: 5** — Robert, 2026-12-09: the steady rate from the week of
+  Dec 14, 3 reels + 2 carousels. The ramp below sets lower weeks, never higher.
+- **Why 5** (research 2026-12-09, spark#255): Buffer's study of 2.1M Instagram feed
+  posts from 102K accounts, each account compared with itself: 3–5 posts/week is the
+  sweet spot — reach per post +12% and follower growth 2.2x against 1–2/week. 6–9/week
+  adds less per step (+18% reach) and asks for a new look every night, which §3/§5 make
+  the costly part. Facebook's "1–2 a day" advice is not measured; Socialinsider's FB data
+  has Reels leading engagement and link posts near zero. Every post goes to both IG and
+  FB, so 5 is the top of the measured sweet spot on IG and enough on FB.
+- **How it is enforced:** `marketing-post` refuses a 6th feed post in any 7 days
+  (rolling, not a calendar week), and the nightly job only takes a row whose week has
+  started. Weeks already planned with 4 rows: the next §7 review adds a 5th row to each
+  week from Dec 14 on, and new weeks get 5.
+
 - Set 2026-10-15 for the academic year (spark#140); a student audience peaks
   around exams, so the cadence follows the exam calendar instead of a flat
   ramp.
@@ -175,11 +189,11 @@ Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 
   | Oct 19 | 2 | restart after six weeks without posts |
   | Oct 26 – Nov 23 | 3–4 | midterms tail, reading week, Thanksgiving |
   | Nov 30 – Dec 7 | 5 | finals peak |
-  | Dec 14 | 4 | last finals |
+  | Dec 14 | 5 | last finals |
   | Dec 21 – Dec 28 | 3 | winter break (floor) |
-  | Jan 4 | 4 | UK January exams |
+  | Jan 4 | 5 | UK January exams |
   | Jan 11 – Jan 18 | 5 | new semester, new decks |
-  | From Jan 25 | 4 | steady (2 reels + 2 carousels) |
+  | From Jan 25 | 5 | steady (3 reels + 2 carousels) |
 
 - Floor: never below 3/week. Consistency beats bursts: if a week can't be
   filled, spread posts out instead of batching.
