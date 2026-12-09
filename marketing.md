@@ -326,42 +326,48 @@ weeks", never "finals on Dec 7".
 |---|---|---|---|---|---|---|---|---|
 | Nov 16 | 3 | Carousel | By hand vs SnapDeck | PDF import | "Law reading list: 6 PDFs, 1 week. Print and copy — or import?" | — | law library long tables, green-shaded lamps, stacked casebooks, deep wood | built 2026-11-10 6af328a22584cc1de91f |
 | Dec 14 | 4 | Carousel | Yours only | No account, no upload | "No account, no email, no upload: what that means for your notes." | — | closed notebook on a frosty windowsill, clean white light | built 2026-12-09 postiz:cmxg7luyi001huw7r9iznoces |
+| Dec 14 | 5 | Reel | Snap it | Photos of slides | "Last review session before Friday's final, and the slides won't be posted." | Highlighter · v3 e-min | tiered lecture hall from the side aisle, projector beam through dust, December dark in the high windows, gold pencil on a fold-down desk | queued |
 | Dec 21 | 1 | Carousel | Ranked | Short daily study | "Winter break, January exams: 4 ways to keep it fresh, ranked." | — | cottage table by a fire, card stack, gold mug, snow outside | queued |
-| Dec 21 | 2 | Reel | Snap it | Vocab from anywhere | "Christmas-market menu in German? That's a vocab deck." | Highlighter · v3 e-min | wooden market stall counter, steaming mug, light bokeh, menu card far out of focus | queued |
+| Dec 21 | 2 | Reel | Snap it | Vocab from anywhere | "Christmas-market menu in German? That's a vocab deck." | Lamp · v4 d-major | wooden market stall counter, steaming mug, light bokeh, menu card far out of focus | queued |
 | Dec 21 | 3 | Carousel | Countdown | Study mode | "January exam in 3 weeks, and it's Christmas: a 20-minute-a-day plan." | — | sofa arm with a notebook, tree lights far out of focus | queued |
-| Dec 28 | 1 | Reel | No signal | Works offline | "Cabin, no wifi, mocks in January." | Lamp · v4 d-major | snowy cabin window, wood-stove glow, notebook on a blanket | queued |
+| Dec 28 | 1 | Reel | No signal | Works offline | "Cabin, no wifi, mocks in January." | Highlighter · v1 a-major | snowy cabin window, wood-stove glow, notebook on a blanket | queued |
 | Dec 28 | 2 | Carousel | One deck per subject | A deck per subject | "New semester, new modules: one deck per subject from day one." | — | crisp white desk, new notebooks still in wrap, January light | queued |
 | Dec 28 | 3 | Carousel | Science, no numbers | Testing effect | "New year, four modules: test yourself, don't re-read." | — | sunrise over a city skyline from a student flat, gold | queued |
-| Jan 4 | 1 | Reel | Countdown | Photo → deck | "January exams next week. Three modules, notes from September." | Highlighter · v1 a-major | frosty bike rack outside a library at dawn, warm lit windows | queued |
+| Jan 4 | 1 | Reel | Countdown | Photo → deck | "January exams next week. Three modules, notes from September." | Lamp · v5 c-min | frosty bike rack outside a library at dawn, warm lit windows | queued |
 | Jan 4 | 2 | Carousel | By hand vs SnapDeck | Full site comparison | "Building a deck from one chapter: by hand vs with SnapDeck." | — | flat-lay of pens, blank index cards and a rubber band on cream paper | queued |
-| Jan 4 | 3 | Reel | Snap it | Textbook page → deck | "30-page chapter, first lecture tomorrow." | Lamp · v5 c-min | campus bookstore aisle, spines blurred, paper bag on the floor | queued |
+| Jan 4 | 3 | Reel | Snap it | Textbook page → deck | "30-page chapter, first lecture tomorrow." | Highlighter · v0 c-major | campus bookstore aisle, spines blurred, paper bag on the floor | queued |
 | Jan 4 | 4 | Carousel | One deck per subject | Volume problem (law) | "Contract law: 40 cases, one deck per topic." | — | stacked yellow legal pads, brass lamp, dark wood | queued |
-| Jan 11 | 1 | Reel | Snap it | Lecture slides | "Syllabus week, and the slides are already 60 pages." | Highlighter · v0 c-major | lecture-hall seat view, closed laptop, slide glow, January blue | queued |
+| Jan 4 | 5 | Reel | 1 a.m. | Dark mode | "Back to uni tomorrow, stats exam on Tuesday, and the whole house is asleep." | Lamp · v2 g-min | parents' kitchen table at night, cooker-hood light as the only gold, indigo garden window, a tinsel scrap far out of focus | queued |
+| Jan 11 | 1 | Reel | Snap it | Lecture slides | "Syllabus week, and the slides are already 60 pages." | Highlighter · v3 e-min | lecture-hall seat view, closed laptop, slide glow, January blue | queued |
 | Jan 11 | 2 | Carousel | Ranked | Short daily study | "Spring semester habits, ranked: from 'next week' to 10 minutes a day." | — | sunny dorm desk, a plant, gold lamp, morning | queued |
-| Jan 11 | 3 | Reel | Yours only | Nothing leaves your phone | "Exam notes full of your own mistakes. Nobody else's business." | Lamp · v2 g-min | notebook in a coat pocket on a snowy bench | queued |
+| Jan 11 | 3 | Reel | Yours only | Nothing leaves your phone | "Exam notes full of your own mistakes. Nobody else's business." | Lamp · v4 d-major | notebook in a coat pocket on a snowy bench | queued |
 | Jan 11 | 4 | Carousel | Science, no numbers | Desirable difficulties | "Anatomy cards feel harder than re-reading the chapter? That's the point." | — | close-up of a card stack with a gold clip, grey morning | queued |
 | Jan 11 | 5 | Carousel | One deck per subject | A deck per subject (boards) | "MCAT prep starting this month: one deck per subject." | — | medical library, review books with blurred spines, cool light | queued |
-| Jan 18 | 1 | Reel | No signal | Works offline | "40 minutes underground, zero signal, quiz on Friday." | Highlighter · v3 e-min | empty subway platform, tiles, train blur, yellow safety line | queued |
+| Jan 18 | 1 | Reel | No signal | Works offline | "40 minutes underground, zero signal, quiz on Friday." | Highlighter · v1 a-major | empty subway platform, tiles, train blur, yellow safety line | queued |
 | Jan 18 | 2 | Carousel | One deck per subject | Decks in the language you study | "Learning Japanese? Turn this week's textbook page into a deck." | — | cup of green tea, blurred textbook page, washi-paper texture, morning | queued |
-| Jan 18 | 3 | Reel | Snap it | Handout → deck | "Lab handout: 6 pages of terms before Thursday's practical." | Lamp · v4 d-major | empty lab bench, safety goggles, glassware, cool white with a gold lamp | queued |
+| Jan 18 | 3 | Reel | Snap it | Handout → deck | "Lab handout: 6 pages of terms before Thursday's practical." | Lamp · v5 c-min | empty lab bench, safety goggles, glassware, cool white with a gold lamp | queued |
 | Jan 18 | 4 | Carousel | By hand vs SnapDeck | Works offline | "Index cards or your phone in a library basement with no wifi?" | — | basement book stacks, low ceiling, single warm bulb | queued |
-| Jan 18 | 5 | Reel | 1 a.m. | Photo → deck | "Week 2, and four chapters to catch up on already." | Highlighter · v1 a-major | beanbag in a dorm, laundry pile, loose notes, late-night lamp | queued |
+| Jan 18 | 5 | Reel | 1 a.m. | Photo → deck | "Week 2, and four chapters to catch up on already." | Highlighter · v0 c-major | beanbag in a dorm, laundry pile, loose notes, late-night lamp | queued |
 | Jan 25 | 1 | Carousel | Science, no numbers | Testing effect (A/B) | "Two ways to study the same chapter. Only one shows up in the exam." | — | two coffee cups side by side in split warm/cool light | queued |
-| Jan 25 | 2 | Reel | Snap it | Photos of whiteboards | "Study group filled the whiteboard. Someone's about to wipe it." | Lamp · v5 c-min | glass-walled group study room, gold marker on the ledge, smudged board | queued |
+| Jan 25 | 2 | Reel | Snap it | Photos of whiteboards | "Study group filled the whiteboard. Someone's about to wipe it." | Lamp · v2 g-min | glass-walled group study room, gold marker on the ledge, smudged board | queued |
 | Jan 25 | 3 | Carousel | Countdown | Study mode | "First quiz in a week: a 7-day plan from the slides you have." | — | weekday desk at sunrise, pale gold | queued |
-| Jan 25 | 4 | Reel | One deck per subject | Volume problem (nursing) | "Nursing: 120 terms before the first anatomy quiz." | Highlighter · v0 c-major | skills-lab bed with a folded blanket, stethoscope, cool blue | queued |
-| Feb 1 | 1 | Reel | Yours only | No sign-up, no upload | "Quiz in an hour, and the app wants an account first? Not this one." | Lamp · v2 g-min | café window seat in the rain, gold lamp | queued |
+| Jan 25 | 4 | Reel | One deck per subject | Volume problem (nursing) | "Nursing: 120 terms before the first anatomy quiz." | Highlighter · v3 e-min | skills-lab bed with a folded blanket, stethoscope, cool blue | queued |
+| Jan 25 | 5 | Reel | 1 a.m. | PDF import | "First quiz tomorrow. You just found out there was a reading list." | Lamp · v4 d-major | dorm laundry room at night, folded hoodie on the bench, round dryer window glowing gold, indigo window | queued |
+| Feb 1 | 1 | Reel | Yours only | No sign-up, no upload | "Quiz in an hour, and the app wants an account first? Not this one." | Highlighter · v1 a-major | café window seat in the rain, gold lamp | queued |
 | Feb 1 | 2 | Carousel | Ranked | Photo → deck | "Ways to make flashcards, ranked by time: by hand to one photo." | — | overhead stationery spread: scissors, card, pens, on indigo paper | queued |
-| Feb 1 | 3 | Reel | No signal | Works offline | "Library wifi down again, quiz at 2. The deck still works." | Highlighter · v3 e-min | library atrium in winter sun, gold banister, long shadows | queued |
+| Feb 1 | 3 | Reel | No signal | Works offline | "Library wifi down again, quiz at 2. The deck still works." | Lamp · v5 c-min | library atrium in winter sun, gold banister, long shadows | queued |
 | Feb 1 | 4 | Carousel | Science, no numbers | Spacing effect | "Midterms in 3 weeks, four chapters each: space it out now." | — | February park bench with thin snow, notebook, grey-lilac | queued |
-| Feb 8 | 1 | Reel | 1 a.m. | A deck per subject | "Valentine's plans: you, a coffee, and 120 anatomy terms." | Lamp · v4 d-major | café table, pink-and-gold light, latte, closed notebook | queued |
+| Feb 1 | 5 | Reel | Snap it | Photo → deck | "Seminar on Thursday, and the reading is a photocopy of a photocopy." | Highlighter · v0 c-major | seminar room after hours, oval table, chairs pushed in, a gold binder clip on a stack of photocopies, blue-hour window | queued |
+| Feb 8 | 1 | Reel | 1 a.m. | A deck per subject | "Valentine's plans: you, a coffee, and 120 anatomy terms." | Lamp · v2 g-min | café table, pink-and-gold light, latte, closed notebook | queued |
 | Feb 8 | 2 | Carousel | Countdown | Study mode | "Spring midterms in 2 weeks: what to do each day." | — | early-spring window, snowdrops in a jar, notebook | queued |
-| Feb 8 | 3 | Reel | Snap it | Edit any card | "Bio deck from Tuesday's lecture, one card came out wrong? Fix it in a tap." | Highlighter · v1 a-major | pencil eraser shavings macro, gold pencil, grey morning | queued |
+| Feb 8 | 3 | Reel | Snap it | Edit any card | "Bio deck from Tuesday's lecture, one card came out wrong? Fix it in a tap." | Highlighter · v3 e-min | pencil eraser shavings macro, gold pencil, grey morning | queued |
 | Feb 8 | 4 | Carousel | One deck per subject | A deck per subject | "Psych 101: 50 key terms, one photo per page." | — | lecture-hall stairs with a backpack, late-afternoon light | queued |
-| Feb 15 | 1 | Reel | Countdown | Cards you miss come back | "Midterm in 5 days. Start with the cards you missed." | Lamp · v5 c-min | dusk campus, lilac sky, lit library windows | queued |
+| Feb 8 | 5 | Reel | No signal | Works offline | "Placement week in a hospital basement: no signal, pharm midterm in 2 weeks." | Lamp · v4 d-major | empty basement canteen table, plastic tray, a gold-wrapped snack bar, cool fluorescent indigo | queued |
+| Feb 15 | 1 | Reel | Countdown | Cards you miss come back | "Midterm in 5 days. Start with the cards you missed." | Highlighter · v1 a-major | dusk campus, lilac sky, lit library windows | queued |
 | Feb 15 | 2 | Carousel | By hand vs SnapDeck | Price (free to start) | "What it costs: index cards, pens, your evening — or free to start." | — | stationery-shop shelf far out of focus, a tin of gold paper clips, warm | queued |
-| Feb 15 | 3 | Reel | No signal | Works offline | "Field-trip coach, two hours, no signal, test on Monday." | Highlighter · v0 c-major | coach window, early-spring countryside, notebook | queued |
+| Feb 15 | 3 | Reel | No signal | Works offline | "Field-trip coach, two hours, no signal, test on Monday." | Lamp · v5 c-min | coach window, early-spring countryside, notebook | queued |
 | Feb 15 | 4 | Carousel | Science, no numbers | Generation effect | "Today's lecture notes: turn them into questions tonight." | — | gold sticky notes on a window grid, evening city | queued |
+| Feb 15 | 5 | Reel | One deck per subject | Decks in the language you study | "Spanish midterm in 10 days: six chapters of vocab lists." | Highlighter · v0 c-major | kitchen window ledge, a bowl of oranges catching late-February sun, grey-lilac sky | queued |
 
 Plan totals (by week-of month): 71 posts — Oct 5, Nov 21, Dec 15, Jan 18,
 Feb 12. Reels 35, carousels 36. All `queued`.
@@ -386,12 +392,16 @@ Feb 12. Reels 35, carousels 36. All `queued`.
   in §8.
 - **Status** (spark#136): `queued` → `built <date> <postId>` (created,
   scheduled) → `posted <date> <postId>`. The nightly job builds the first
-  `queued` row whose week starts within 7 days, one row per night, and writes
+  `queued` row whose week has started (Week of <= today), one row per night,
+  within §4's Feed posts per week over any 7 days (spark#255), and writes
   its status here. Rows leave this table once their post is published
   (spark#138).
 - Extend the plan by ~4 weeks when fewer than 4 weeks of `queued` rows remain
   (next: late Feb – March 2027 — spring midterms, spring break, then spring
   finals and AP/IB exams in May), using the calendar hooks table; log it in §8.
+- Every planned week holds §4's posts for that week (the §4 table), in §4's
+  format mix (from Dec 14: 3 reels + 2 carousels); extend with that many rows
+  per week.
 
 ## 7. 7-day review procedure
 
