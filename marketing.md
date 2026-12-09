@@ -311,7 +311,7 @@ weeks", never "finals on Dec 7".
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Reel look · music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|---|
 | Nov 16 | 3 | Carousel | By hand vs SnapDeck | PDF import | "Law reading list: 6 PDFs, 1 week. Print and copy — or import?" | — | law library long tables, green-shaded lamps, stacked casebooks, deep wood | built 2026-11-10 6af328a22584cc1de91f |
-| Dec 14 | 4 | Carousel | Yours only | No account, no upload | "No account, no email, no upload: what that means for your notes." | — | closed notebook on a frosty windowsill, clean white light | queued |
+| Dec 14 | 4 | Carousel | Yours only | No account, no upload | "No account, no email, no upload: what that means for your notes." | — | closed notebook on a frosty windowsill, clean white light | built 2026-12-09 postiz:cmxg7luyi001huw7r9iznoces |
 | Dec 21 | 1 | Carousel | Ranked | Short daily study | "Winter break, January exams: 4 ways to keep it fresh, ranked." | — | cottage table by a fire, card stack, gold mug, snow outside | queued |
 | Dec 21 | 2 | Reel | Snap it | Vocab from anywhere | "Christmas-market menu in German? That's a vocab deck." | Highlighter · v3 e-min | wooden market stall counter, steaming mug, light bokeh, menu card far out of focus | queued |
 | Dec 21 | 3 | Carousel | Countdown | Study mode | "January exam in 3 weeks, and it's Christmas: a 20-minute-a-day plan." | — | sofa arm with a notebook, tree lights far out of focus | queued |
