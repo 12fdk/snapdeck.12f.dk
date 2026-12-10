@@ -1,6 +1,6 @@
 # SnapDeck AI — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: built Dec 14 #5 `snapdeck-dec14-5`, postiz:cmxhnxp01001suw7r9xzlds4b, scheduled 2026-12-10T17:00Z Thu (same-day slot); §7 review not due (Thursday); plan_prune removed nothing; no failed posts
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-10 (built Dec 14 #5 `snapdeck-dec14-5`, postiz:cmxhnxp01001suw7r9xzlds4b, scheduled 2026-12-10T17:00Z Thu (same-day slot); §7 review not due (Thursday); plan_prune removed nothing; no failed posts)
 
 ## 1. What this is & how it's updated
 
