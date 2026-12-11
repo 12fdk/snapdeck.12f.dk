@@ -1,6 +1,6 @@
 # SnapDeck AI — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-10 (built Dec 14 #5 `snapdeck-dec14-5`, postiz:cmxhnxp01001suw7r9xzlds4b, scheduled 2026-12-10T17:00Z Thu (same-day slot); §7 review not due (Thursday); plan_prune removed nothing; no failed posts)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-11 (no row due; first `queued` is Dec 21 #1, first due night Mon Dec 14; §7 not due Friday; funnel flat, 1 App Store tap)
 
 ## 1. What this is & how it's updated
 
@@ -818,6 +818,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-10 | built `snapdeck-dec14-5` (postiz:cmxhnxp01001suw7r9xzlds4b), §6 Dec 14 #5 "Last review session before Friday's final, and the slides won't be posted." (reel, Snap it, Photos of slides) | IG/FB scheduled 2026-12-10T17:00Z Thu — first slot in §4's window after next-allowed 15:00Z; 20 h gap OK (last published 12-08T22:38Z), 5th feed post in the rolling 7 days · funnel 7d (12-03→12-10): profile taps 0 / site landings 0 / App Store taps 1 (pageviews 48 vs 36) — product-focused | — (built, not yet published) | 18.5 s reel: 5 body shots (3 stills + 2 LTX clips, 3.0/3.5/3.0/3.0/3.0 s) + 3 s end card with the real icon; Highlighter skin · music v3 e-min (last 6 reels v3,v4,v1,v5,v0,v2); overlays verbatim claim substrings (Photos & slides / Point your camera… / SnapDeck AI turns them… / Cards you miss come back.); fresh shoot — night tiered lecture hall from the side aisle at desk level, cold blue-white projector beam through dust, ink-indigo shadows, gold pencil the only gold (new vs Dec 3: afternoon, floor-height, scarf); all frames checked: no legible words, faces, phones or screens; IG CTA "Download free on the App Store", FB rewritten with link + share ask; set-status slug quirk: row had no slug cell after the spark#255 plan fill, matched on the Feature cell "Photos of slides" |
 
 - 2026-12-09 — early-publish watch on `snapdeck-dec14-4` (postiz:cmxg7luyi001huw7r9iznoces, scheduled 2026-12-17T17:00Z): Postiz is set to publish at scheduledAt and never moves a post, but the previous Postiz post (cmxf7egle0015uw7rcxy7a165, slot 2026-12-14T17:00Z) actually published 2026-12-08T22:38Z, ~5 days early. If cmxg7luyi001huw7r9iznoces shows as published before Dec 17, log the actual publish time here; the plan_prune row removal then proceeds as normal. Do not re-create or reschedule it.
+- 2026-12-11 — no row due tonight: first `queued` §6 row is Dec 21 #1, week starts Mon Dec 21 (10 days out; due only when ≤7 — first due night Mon Dec 14). §7 review not due (Friday — runs Mondays); social_metrics: 0 posts with 7-day results. `plan_prune` removed nothing. Funnel 7d (12-04→12-11): profile taps 0, landings 0, App Store taps 1 (pageviews 50, visitors 48, visits 49 vs 33/32/32) — next row product-focused. No failed posts; schedule next-allowed 2026-12-11T15:00Z but plan gate (≤7 days) not met. Next build: Mon Dec 14, Dec 21 #1 (carousel, Ranked, "Winter break, January exams: 4 ways to keep it fresh, ranked.")
 
 ## 9. Open questions & watch items
 
