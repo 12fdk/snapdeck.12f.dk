@@ -326,8 +326,7 @@ weeks", never "finals on Dec 7".
 |---|---|---|---|---|---|---|---|---|
 | Nov 16 | 3 | Carousel | By hand vs SnapDeck | PDF import | "Law reading list: 6 PDFs, 1 week. Print and copy — or import?" | — | law library long tables, green-shaded lamps, stacked casebooks, deep wood | built 2026-11-10 6af328a22584cc1de91f |
 | Dec 14 | 4 | Carousel | Yours only | No account, no upload | "No account, no email, no upload: what that means for your notes." | — | closed notebook on a frosty windowsill, clean white light | built 2026-12-09 postiz:cmxg7luyi001huw7r9iznoces |
-| Dec 21 | 2 | Reel | Snap it | Vocab from anywhere | "Christmas-market menu in German? That's a vocab deck." | Lamp · v4 d-major | wooden market stall counter, steaming mug, light bokeh, menu card far out of focus | built 2026-12-15 postiz:cmxot0ug0000luw99b486wg4z |
-| Dec 21 | 3 | Carousel | Countdown | Study mode | "January exam in 3 weeks, and it's Christmas: a 20-minute-a-day plan." | — | sofa arm with a notebook, tree lights far out of focus | queued |
+| Dec 21 | 3 | Carousel | Countdown | Study mode | "January exam in 3 weeks, and it's Christmas: a 20-minute-a-day plan." | — | sofa arm with a notebook, tree lights far out of focus | built 2026-12-16 postiz:cmxq7tuno000uuw99eqebnva0 |
 | Dec 28 | 1 | Reel | No signal | Works offline | "Cabin, no wifi, mocks in January." | Highlighter · v1 a-major | snowy cabin window, wood-stove glow, notebook on a blanket | queued |
 | Dec 28 | 2 | Carousel | One deck per subject | A deck per subject | "New semester, new modules: one deck per subject from day one." | — | crisp white desk, new notebooks still in wrap, January light | queued |
 | Dec 28 | 3 | Carousel | Science, no numbers | Testing effect | "New year, four modules: test yourself, don't re-read." | — | sunrise over a city skyline from a student flat, gold | queued |
