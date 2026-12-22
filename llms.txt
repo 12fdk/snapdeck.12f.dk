@@ -28,6 +28,7 @@ SnapDeck AI is an iOS app that uses Apple Intelligence to generate flashcards fr
 
 Study advice for students, published at https://snapdeck.12f.dk/blog/ (RSS: https://snapdeck.12f.dk/feed.xml).
 
+- [Best AI flashcard apps (2026): which ones make cards from your notes?](https://snapdeck.12f.dk/blog/best-ai-flashcard-apps/) — study-tips, 2026-12-22. Compares the flashcard apps that draft cards from study material with AI: Quizlet's cloud study guides, Brainscape's capped free AI generation, Anki's manual cards and scheduler, and the on-device iPhone photo path.
 - [How to Study From a Textbook You Cannot Afford to Read All Of](https://snapdeck.12f.dk/blog/study-from-a-textbook/) — study-tips, 2026-12-15. Explains how to study from a textbook you cannot afford to read all of: find the chapters and pages your course actually tests, read them in a few active passes instead of rereading them, and test yourself on what you read.
 - [How to study a subject you hate (and actually start)](https://snapdeck.12f.dk/blog/how-to-study-a-subject-you-hate/) — study-tips, 2026-12-08. A practical plan for studying a subject you avoid.
 - [Is rereading notes effective? What to do instead](https://snapdeck.12f.dk/blog/is-rereading-notes-effective/) — memory-science, 2026-12-01. Explains why rereading notes produces familiarity and short-term recall but weaker long-term retention than testing yourself, with the testing-effect research behind it.

@@ -65,6 +65,10 @@ SnapDeck AI is built with privacy as a core principle:
 
 The SnapDeck AI blog publishes practical study advice for students at https://snapdeck.12f.dk/blog/ (RSS feed: https://snapdeck.12f.dk/feed.xml). Posts are tagged `study-tips`, `memory-science` or `exam-prep`.
 
+### Best AI flashcard apps (2026): which ones make cards from your notes? (2026-12-22, study-tips)
+https://snapdeck.12f.dk/blog/best-ai-flashcard-apps/
+Compares the flashcard apps that draft cards from study material with AI: Quizlet's cloud study guides, Brainscape's capped free AI generation, Anki's manual cards and scheduler, and the on-device iPhone photo path. States December 2026 prices, notes Cram's retirement on November 9, 2026, and explains why generated cards still need checking and spacing you control.
+
 ### How to Study From a Textbook You Cannot Afford to Read All Of (2026-12-15, study-tips)
 https://snapdeck.12f.dk/blog/study-from-a-textbook/
 Explains how to study from a textbook you cannot afford to read all of: find the chapters and pages your course actually tests, read them in a few active passes instead of rereading them, and test yourself on what you read. Includes a mapping method for finding the testable slice, a chapter-reading routine with a close-the-book step, and a spacing plan for the pages you keep.
