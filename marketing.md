@@ -1,6 +1,6 @@
 # SnapDeck AI — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-22 (snapdeck-dec28-2 built: cut-paper carousel, postiz:cmxys3ox6000suw8t1ju3rpr3, scheduled 17:00Z)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-23 (snapdeck-dec28-3 built: film-grain sunrise carousel, postiz:cmy07n22j0006uwduc9zmg179, scheduled 17:00Z)
 
 ## 1. What this is & how it's updated
 
@@ -441,6 +441,19 @@ Feb 12. Reels 35, carousels 36. All `queued`.
 
 ## 8. Learnings log
 
+<!-- what-works: 2026-12-23 -->
+**What works** (written 2026-12-23, rewritten every 7 days; EXPLORE MODE to 2027-01-31, nothing narrowed)
+
+- **Basis:** 4 posts have 7-day results (reach = IG reach + FB plays/views): 102, 4, 1, 0; median 2.5. Saves 0, shares 0, eng 0 on all four. Nothing is a pattern yet (needs 8+); all below is early sign.
+- **Breakout (≥3x median = 7.5): one.** Dorm-floor 1 a.m. reel "Last exam done. The 300 index cards on your floor: also done." reach 102 (IG 102, FB 0), 41x the median. Early sign (n=1). It went out ~5 days early, Tue 23h Copenhagen, so look, hook and slot are confounded. Vary it once (same relief hook, new scene), don't clone it.
+- **Reels, early sign (n=3):** 102 / 4 / 1, median 4. "Snap it" reels n=2: 4 (night-market lantern, skip 100%) and 1 (lecture-hall slides, skip 66%); "1 a.m." n=1: 102.
+- **Carousels, early sign (n=1):** ranked winter-break carousel, cottage-table look: reach 0, saves 0. No carousel save exists yet, so saves can't be weighed.
+- **Tried in EXPLORE:** ranked cottage carousel → reach 0; night-market lantern reel → 4; flat-vector illustrated reel (dec28-1), cut-paper shadowbox carousel (dec28-2) and 35mm film-grain sunrise diary carousel (dec28-3) → built, no 7-day result yet.
+- **Funnel:** 0 profile taps and 0 landings from social, 1 App Store tap a week (not post-attributable, no /go hop); site pageviews flat at 45–52. No post has moved it. Reach is the only usable signal, and it is near zero.
+- **Unchanged:** §7 thresholds and §4 cadence. Early publishing blurs the hour: log each post's actual publish time.
+- **Next week, try:** (1) a 6–8 s reel, since every reel so far is 15–19 s; (2) a carousel of 3–4 sample Q&A flashcards from one real topic, as value-first content with the product only in the CTA; (3) a deadpan, relatable first-person tone (a short confession, not a how-to), since every caption so far is product-focused.
+<!-- /what-works -->
+
 Append-only. Newest at bottom. Never edit or delete rows.
 
 | Date | Post | Numbers | Verdict | Change |
@@ -817,6 +830,8 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-21 | built snapdeck-dec28-1 (postiz:cmxxd864r000fuw8twfmm9199), §6 Dec 28 #1 "No wifi. Mocks in January." (reel, No signal) | IG/FB 2026-12-21T17:00Z Mon, first §4 slot ≥ 15:00Z, 5th in rolling 7d · funnel: 0/0/1 App Store tap — product-focused | — | EXPLORE: first fully illustrated flat-vector reel (coral/teal/sun-yellow, punchy, no photography) — not §3/§5 precedent. 5 fresh 9:16 flat stills, vision-QA pass (no text/faces/phones); v1 a-major (free in last 6); 19.5 s, 5 shots + end card; verbatim claims; CTA "Try SnapDeck AI free"; Claude r1 fixed FB claim duplicate, r2 PASS.
 | 2026-12-22 | cmxncrbdf000auw99tdfgpqm2 "Winter break, January exams: 4 ways to keep it fresh, ranked." (carousel, Ranked, snapdeck-dec21-1) | IG r0/l0/c0/s0/sh0 · FB impressions 0 reactions 0 clicks 0 · Umami 7d: 0 App Store taps (pv 45 vs 52) | FAIL (reach 0 <=1 and eng 0) | EXPLORE experiment: first ranked carousel on this account (cottage-table snow-dusk look); did not beat median reach (0 vs 0) — reach still ~0 on carousels; EXPLORE MODE: no row rewrites/rotate-outs |
 | 2026-12-22 | built snapdeck-dec28-2 (postiz:cmxys3ox6000suw8t1ju3rpr3), §6 Dec 28 #2 "Three syllabi, week one, zero decks." (carousel, One deck per subject) | IG/FB 2026-12-22T17:00Z Mon, first §4 slot ≥ next-allowed 15:00Z · funnel 7d: 0 profile / 0 landing / 1 App Store tap (pv 45 vs 52) — product-focused | — | EXPLORE: first handmade cut-paper shadowbox look (bright high-key craft, sage/plum/cobalt/lemon on cream, overhead daylight) — not dim gold-and-indigo desks; brisk dry week-one tone; 7 slides T P T T P T T, 2 fresh 4:5 photos vision-QA pass; three-module scenario; CTA "Download free on the App Store" + "Save this for exam season"; Claude r1 PASS (1 minor FB wording fix applied). |
+| 2026-12-23 | cmxot0ug0000luw99b486wg4z "Christmas-market menu in German? That's a vocab deck." (reel, video, snapdeck-dec21-2) | IG r4/l0/c0/s0/sh0 (views 4, skip 100%) · FB plays 0/reactions 0 · Umami 7d: 0 IG/FB referrer landings, 1 appstore-click (not post-attributable) | HOLD (reach 4 < 5, eng 0) | EXPLORE note: first night-market/lantern scene, Lamp skin, v4 d-major; beat the reviewed median (4 vs 2.5), not a breakout (best 102) — reach still ~0 account-wide |
+| 2026-12-23 | built snapdeck-dec28-3 (postiz:cmy07n22j0006uwduc9zmg179), §6 Dec 28 #3 "New year, four modules: test yourself, don't re-read." (carousel, Science no numbers, Testing effect) | IG/FB 2026-12-23T17:00Z Wed, first §4 slot >= next-allowed 15:00Z · funnel 7d: 0 profile / 0 landing / 1 App Store tap (pv 45 vs 46) — product-focused | — | EXPLORE: first 35mm film-grain sunrise-skyline carousel in a quiet diary tone — not the usual dim desk-level gold-and-indigo look; 7 slides T P T T P T T, 2 fresh 4:5 photos vision-QA pass; study-mode message only; CTA "Download free on the App Store" + "Save this for exam season"; Claude r1 PASS |
 
 - 2026-12-09 — early-publish watch on `snapdeck-dec14-4` (postiz:cmxg7luyi001huw7r9iznoces, scheduled 2026-12-17T17:00Z): Postiz is set to publish at scheduledAt and never moves a post, but the previous Postiz post (cmxf7egle0015uw7rcxy7a165, slot 2026-12-14T17:00Z) actually published 2026-12-08T22:38Z, ~5 days early. If cmxg7luyi001huw7r9iznoces shows as published before Dec 17, log the actual publish time here; the plan_prune row removal then proceeds as normal. Do not re-create or reschedule it.
 - 2026-12-11 — no row due tonight: first `queued` §6 row is Dec 21 #1, week starts Mon Dec 21 (10 days out; due only when ≤7 — first due night Mon Dec 14). §7 review not due (Friday — runs Mondays); social_metrics: 0 posts with 7-day results. `plan_prune` removed nothing. Funnel 7d (12-04→12-11): profile taps 0, landings 0, App Store taps 1 (pageviews 50, visitors 48, visits 49 vs 33/32/32) — next row product-focused. No failed posts; schedule next-allowed 2026-12-11T15:00Z but plan gate (≤7 days) not met. Next build: Mon Dec 14, Dec 21 #1 (carousel, Ranked, "Winter break, January exams: 4 ways to keep it fresh, ranked.")
