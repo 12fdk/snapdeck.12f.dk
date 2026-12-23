@@ -325,8 +325,7 @@ weeks", never "finals on Dec 7".
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Reel look · music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|---|
 | Nov 16 | 3 | Carousel | By hand vs SnapDeck | PDF import | "Law reading list: 6 PDFs, 1 week. Print and copy — or import?" | — | law library long tables, green-shaded lamps, stacked casebooks, deep wood | built 2026-11-10 6af328a22584cc1de91f |
-| Dec 28 | 2 | Carousel | One deck per subject | A deck per subject | "New semester, new modules: one deck per subject from day one." | — | crisp white desk, new notebooks still in wrap, January light | built 2026-12-22 postiz:cmxys3ox6000suw8t1ju3rpr3 |
-| Dec 28 | 3 | Carousel | Science, no numbers | Testing effect | "New year, four modules: test yourself, don't re-read." | — | sunrise over a city skyline from a student flat, gold | queued |
+| Dec 28 | 3 | Carousel | Science, no numbers | Testing effect | "New year, four modules: test yourself, don't re-read." | — | sunrise over a city skyline from a student flat, gold | built 2026-12-23 postiz:cmy07n22j0006uwduc9zmg179 |
 | Jan 4 | 1 | Reel | Countdown | Photo → deck | "January exams next week. Three modules, notes from September." | Lamp · v5 c-min | frosty bike rack outside a library at dawn, warm lit windows | queued |
 | Jan 4 | 2 | Carousel | By hand vs SnapDeck | Full site comparison | "Building a deck from one chapter: by hand vs with SnapDeck." | — | flat-lay of pens, blank index cards and a rubber band on cream paper | queued |
 | Jan 4 | 3 | Reel | Snap it | Textbook page → deck | "30-page chapter, first lecture tomorrow." | Highlighter · v0 c-major | campus bookstore aisle, spines blurred, paper bag on the floor | queued |
