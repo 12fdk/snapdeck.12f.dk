@@ -325,7 +325,7 @@ weeks", never "finals on Dec 7".
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Reel look · music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|---|
 | Nov 16 | 3 | Carousel | By hand vs SnapDeck | PDF import | "Law reading list: 6 PDFs, 1 week. Print and copy — or import?" | — | law library long tables, green-shaded lamps, stacked casebooks, deep wood | built 2026-11-10 6af328a22584cc1de91f |
-| Jan 4 | 1 | Reel | Countdown | Photo → deck | "January exams next week. Three modules, notes from September." | Lamp · v5 c-min | frosty bike rack outside a library at dawn, warm lit windows | queued |
+| Jan 4 | 1 | Reel | Countdown | Photo → deck | "January exams next week. Three modules, notes from September." | Lamp · v5 c-min | frosty bike rack outside a library at dawn, warm lit windows | built 2026-12-28 postiz:cmy7ee355000tuwafnkkaljw5 |
 | Jan 4 | 2 | Carousel | By hand vs SnapDeck | Full site comparison | "Building a deck from one chapter: by hand vs with SnapDeck." | — | flat-lay of pens, blank index cards and a rubber band on cream paper | queued |
 | Jan 4 | 3 | Reel | Snap it | Textbook page → deck | "30-page chapter, first lecture tomorrow." | Highlighter · v0 c-major | campus bookstore aisle, spines blurred, paper bag on the floor | queued |
 | Jan 4 | 4 | Carousel | One deck per subject | Volume problem (law) | "Contract law: 40 cases, one deck per topic." | — | stacked yellow legal pads, brass lamp, dark wood | queued |
