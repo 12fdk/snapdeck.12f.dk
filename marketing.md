@@ -325,8 +325,7 @@ weeks", never "finals on Dec 7".
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Reel look · music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|---|
 | Nov 16 | 3 | Carousel | By hand vs SnapDeck | PDF import | "Law reading list: 6 PDFs, 1 week. Print and copy — or import?" | — | law library long tables, green-shaded lamps, stacked casebooks, deep wood | built 2026-11-10 6af328a22584cc1de91f |
-| Jan 4 | 4 | Carousel | One deck per subject | Volume problem (law) | "Contract law: 40 cases, one deck per topic." | — | stacked yellow legal pads, brass lamp, dark wood | built 2026-12-31 postiz:cmybomz7z0008uwesmc15931t |
-| Jan 4 | 5 | Reel | 1 a.m. | Dark mode | "Back to uni tomorrow, stats exam on Tuesday, and the whole house is asleep." | Lamp · v2 g-min | parents' kitchen table at night, cooker-hood light as the only gold, indigo garden window, a tinsel scrap far out of focus | queued |
+| Jan 4 | 5 | Reel | 1 a.m. | Dark mode | "Back to uni tomorrow, stats exam on Tuesday, and the whole house is asleep." | Lamp · v2 g-min | parents' kitchen table at night, cooker-hood light as the only gold, indigo garden window, a tinsel scrap far out of focus | built 2027-01-01 postiz:cmyd3kulw0000uw85gr4ej5pf |
 | Jan 11 | 1 | Reel | Snap it | Lecture slides | "Syllabus week, and the slides are already 60 pages." | Highlighter · v3 e-min | lecture-hall seat view, closed laptop, slide glow, January blue | queued |
 | Jan 11 | 2 | Carousel | Ranked | Short daily study | "Spring semester habits, ranked: from 'next week' to 10 minutes a day." | — | sunny dorm desk, a plant, gold lamp, morning | queued |
 | Jan 11 | 3 | Reel | Yours only | Nothing leaves your phone | "Exam notes full of your own mistakes. Nobody else's business." | Lamp · v4 d-major | notebook in a coat pocket on a snowy bench | queued |
@@ -437,17 +436,15 @@ Feb 12. Reels 35, carousels 36. All `queued`.
 
 ## 8. Learnings log
 
-<!-- what-works: 2026-12-23 -->
-**What works** (written 2026-12-23, rewritten every 7 days; EXPLORE MODE to 2027-01-31, nothing narrowed)
-
-- **Basis:** 4 posts have 7-day results (reach = IG reach + FB plays/views): 102, 4, 1, 0; median 2.5. Saves 0, shares 0, eng 0 on all four. Nothing is a pattern yet (needs 8+); all below is early sign.
-- **Breakout (≥3x median = 7.5): one.** Dorm-floor 1 a.m. reel "Last exam done. The 300 index cards on your floor: also done." reach 102 (IG 102, FB 0), 41x the median. Early sign (n=1). It went out ~5 days early, Tue 23h Copenhagen, so look, hook and slot are confounded. Vary it once (same relief hook, new scene), don't clone it.
-- **Reels, early sign (n=3):** 102 / 4 / 1, median 4. "Snap it" reels n=2: 4 (night-market lantern, skip 100%) and 1 (lecture-hall slides, skip 66%); "1 a.m." n=1: 102.
-- **Carousels, early sign (n=1):** ranked winter-break carousel, cottage-table look: reach 0, saves 0. No carousel save exists yet, so saves can't be weighed.
-- **Tried in EXPLORE:** ranked cottage carousel → reach 0; night-market lantern reel → 4; flat-vector illustrated reel (dec28-1), cut-paper shadowbox carousel (dec28-2) and 35mm film-grain sunrise diary carousel (dec28-3) → built, no 7-day result yet.
-- **Funnel:** 0 profile taps and 0 landings from social, 1 App Store tap a week (not post-attributable, no /go hop); site pageviews flat at 45–52. No post has moved it. Reach is the only usable signal, and it is near zero.
-- **Unchanged:** §7 thresholds and §4 cadence. Early publishing blurs the hour: log each post's actual publish time.
-- **Next week, try:** (1) a 6–8 s reel, since every reel so far is 15–19 s; (2) a carousel of 3–4 sample Q&A flashcards from one real topic, as value-first content with the product only in the CTA; (3) a deadpan, relatable first-person tone (a short confession, not a how-to), since every caption so far is product-focused.
+<!-- what-works: 2027-01-01 -->
+- **Basis:** 9 posts have 7-day results (reach = IG reach + FB plays/views): 102, 10, 4, 1, 1, 0, 0, 0, 0; median 1, so the 3x bar is 3. Saves 0, shares 0 and eng 0 on all 9 — the only claim that holds over 8+ posts: nobody saves or shares our posts yet. Everything else is early sign (n<8).
+- **Where posts stop:** 8 of 9 are NOT TESTED (median reach 0.5, n=8) — strangers hardly saw them, so the ideas are unjudged, not bad. The one that was shown (dorm-floor reel, reach 102) is WATCHED, NOT KEPT. The next posts change format, look or frame 0 to get shown at all; a post that gets shown needs one line a student would send a friend.
+- **Breakouts (≥3):** dorm-floor reel "Last exam done. The 300 index cards on your floor: also done." reach 102, early sign (n=1) — it went out ~5 days early at 23h Copenhagen, so look, hook and slot are confounded. Flat-vector illustrated reel (dec28-1) reach 10. Night-market lantern reel (dec21-2) reach 4. The illustrated look's one allowed variation is spent on the built carousel jan4-2 (no result yet). Vary the dorm-floor relief hook once, with a new scene.
+- **Reels vs carousels (§7):** video early sign (n=4): 102/10/4/1, median 7. Carousels early sign (n=5): 1/0/0/0/0, median 0. Reels lead on reach; no carousel has a save, so saves cannot be weighed yet.
+- **Tried:** ranked-cottage carousel 0 · lantern reel 4 · flat-vector reel 10 · cut-paper carousel 1 · film-grain sunrise carousel 0 · countdown carousel 0 · frosty privacy carousel 0. Built, unread: deadpan micro-reel (jan4-1), neon-ramen reel (jan4-3), flat-vector carousel (jan4-2), monochrome law reel (jan4-4).
+- **Funnel:** 0 profile taps, 0 landings from social, 1 App Store tap this week (not attributable, no /go hop); pageviews 73 vs 46 prev 7d, not traceable to a post. No post has moved the funnel. The `mechanic` field is "not recorded" on all 9 — tag every new post `save`, `stance`, `proof` or `other`.
+- **Unchanged:** §7 thresholds and §4 cadence. Hour is confounded: 8 of 9 went out at 18h Copenhagen; the only 23h post is the breakout (n=1). Log each post's actual publish time.
+- **Next week, try:** (1) a carousel of 3–4 sample Q&A flashcards from one real topic, as a `save` idea with the product only in the CTA; (2) a `stance` reel: a one-line opinion on a habit (e.g. re-reading), attacking the habit and never a person, on typographic frames; (3) a `proof` reel: one real sentence from a textbook turned on screen into a question and its answer, with no app UI.
 <!-- /what-works -->
 
 Append-only. Newest at bottom. Never edit or delete rows.
