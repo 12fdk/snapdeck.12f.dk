@@ -325,7 +325,6 @@ weeks", never "finals on Dec 7".
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Reel look · music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|---|
 | Nov 16 | 3 | Carousel | By hand vs SnapDeck | PDF import | "Law reading list: 6 PDFs, 1 week. Print and copy — or import?" | — | law library long tables, green-shaded lamps, stacked casebooks, deep wood | built 2026-11-10 6af328a22584cc1de91f |
-| Jan 4 | 5 | Reel | 1 a.m. | Dark mode | "Back to uni tomorrow, stats exam on Tuesday, and the whole house is asleep." | Lamp · v2 g-min | parents' kitchen table at night, cooker-hood light as the only gold, indigo garden window, a tinsel scrap far out of focus | built 2027-01-01 postiz:cmyd3kulw0000uw85gr4ej5pf |
 | Jan 11 | 1 | Reel | Snap it | Lecture slides | "Syllabus week, and the slides are already 60 pages." | Highlighter · v3 e-min | lecture-hall seat view, closed laptop, slide glow, January blue | queued |
 | Jan 11 | 2 | Carousel | Ranked | Short daily study | "Spring semester habits, ranked: from 'next week' to 10 minutes a day." | — | sunny dorm desk, a plant, gold lamp, morning | queued |
 | Jan 11 | 3 | Reel | Yours only | Nothing leaves your phone | "Exam notes full of your own mistakes. Nobody else's business." | Lamp · v4 d-major | notebook in a coat pocket on a snowy bench | queued |
